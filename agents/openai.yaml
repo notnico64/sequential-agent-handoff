@@ -1,0 +1,3 @@
+interface:
+  display_name: "Sequential Agent Handoff"
+  short_description: "Initialize durable agent handoffs, Git checkpoints, and server-aware project memory for sequential project work."
